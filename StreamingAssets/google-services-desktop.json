@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "482125506149",
+    "project_id": "misoten2025e",
+    "storage_bucket": "misoten2025e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482125506149:android:895cbe1599a3779d0f088c",
+        "android_client_info": {
+          "package_name": "com.DefaultCompany.E2025_Misoten"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC490PYeH0Nwf_QlWVT31uMP3LUESHp05E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
